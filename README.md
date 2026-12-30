@@ -91,14 +91,7 @@ This archive was made by scouring old websites (with **[Wayback Machine](https:/
 ---
 
 ## UserCheats
-We're trying to archive all **UserCheats** made for **Cheat Device** too!
-Most of them come from _CheatSync_ backups made by the community!
-
-> [!WARNING]
-> All usercheats are **UNTESTED** and can crash your game.
-> Also it is recommended to use them in the latest releases of **Cheat Device**.
-
----
+Check out the [UserCheats](https://github.com/CheatDevice/CheatDevice-UserCheats) repo!
 
 ## Installing
 Refer to _[Cheat Device Installation Guide](./.github/INSTALLING.md)_.

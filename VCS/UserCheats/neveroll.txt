@@ -1,2 +1,0 @@
-#cheat Never Roll When Falling
-setfloat(pplayer + 0x1C4,  0.0);

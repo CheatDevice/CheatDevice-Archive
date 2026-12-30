@@ -58,17 +58,7 @@ Remember to disable it when running other games in order to not cause problems.
 
 ---
 
-## Installing UserCheats
 
-### LCS
-Copy all `.txt` found inside `LCS/UserCheats` to `ms0:/CHEATS/`.
-
-### VCS
-Copy all `.txt` found inside `VCS/UserCheats` to `ms0:/CHEATS/vcs` (create the `vcs` folder if not present).
-
-> [!WARNING]
-> All usercheats are **UNTESTED** and can crash your game.
-> Also it is recommended to use them in the latest releases of **Cheat Device**.
 
 ---
 
