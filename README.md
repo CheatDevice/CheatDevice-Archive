@@ -91,7 +91,7 @@ This archive was made by scouring old websites (with **[Wayback Machine](https:/
 
 ## UserCheats
 
-Refer to the _[UserCheats repo]((https://github.com/CheatDevice/CheatDevice-UserCheats))_.
+Refer to the _[UserCheats repo](https://github.com/CheatDevice/CheatDevice-UserCheats)_.
 
 ## Installing
 
